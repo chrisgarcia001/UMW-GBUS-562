@@ -17,3 +17,6 @@ This repository holds materials created for the University of Mary Washington's 
    - [Brookfield Bikes Agent Team](week-05/): A team of AI agents that prepares a bicycle maker's response to supplier emails, built with Claude Code.
 6. week-06
    - [Alder Creek Service Desk Assistant](week-06/assistant.py): A command-line tool that sends a customer's heating and cooling service request to Claude with the company's service guide, and returns a JSON reply with a priority, a reply to the customer, and whether a person must review it first.
+7. week-07
+   - [Ridgeway Order Reader](week-07/orders.py): A command-line tool that sends a restaurant customer's order email to Claude with Ridgeway Restaurant Supply's catalog and standing orders, and prints the order lines as JSON, plus the tokens used and how long the call took.
+   - [Model Comparison (compare.py)](week-07/compare.py): Runs the Ridgeway test orders on several Claude models, checks each result in code, logs every case, and compares the models on accuracy, cost per order, speed, and monthly cost.

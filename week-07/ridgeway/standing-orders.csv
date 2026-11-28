@@ -1,0 +1,8 @@
+customer,email,sku,quantity
+Blue Heron Diner,orders@blueherondiner.example,FO-35,6
+Blue Heron Diner,orders@blueherondiner.example,GL-NL,2
+Blue Heron Diner,orders@blueherondiner.example,NP-DIN,1
+Blue Heron Diner,orders@blueherondiner.example,TB-45,2
+Marisol's Taqueria,marisol@marisolstaqueria.example,TO-99,3
+Marisol's Taqueria,marisol@marisolstaqueria.example,DC-32,2
+Marisol's Taqueria,marisol@marisolstaqueria.example,GL-NM,1

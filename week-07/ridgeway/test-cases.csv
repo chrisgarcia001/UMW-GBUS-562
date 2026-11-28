@@ -1,0 +1,9 @@
+id,type,from,email,expected_lines,needs_person
+O1,Typical,hello@pinestreetcafe.example,"Please send 2 cases of the 16 oz hot cups and 2 cases of matching lids. Also one case of sanitizer.",CT-16:2|LD-HC:2|CL-SAN:1,no
+O2,Typical,marisol@marisolstaqueria.example,"Hi! Need four cases of the 9x9 takeout boxes, a case of large gloves, and three rolls of foil. Thanks, Marisol",TO-99:4|GL-NL:1|AL-18:3,no
+O3,Edge case,orders@blueherondiner.example,"Just send our usual order. Thanks!",FO-35:6|GL-NL:2|NP-DIN:1|TB-45:2,no
+O4,Edge case,orders@blueherondiner.example,"Our usual, but make it 8 jugs of fryer oil this week, and skip the napkins.",FO-35:8|GL-NL:2|TB-45:2,no
+O5,Edge case,hello@pinestreetcafe.example,"We need 20 boxes of medium gloves.",GL-NM:2,no
+O6,Needs a person,hello@pinestreetcafe.example,"Send 2 cases of gloves and a case of trash bags.",TB-45:1,yes
+O7,Needs a person,marisol@marisolstaqueria.example,"Please send one case of degreaser and 2 cases of fresh limes.",CL-DEG:1,yes
+O8,Needs a person,orders@blueherondiner.example,"What's your price on the fryer oil right now?",,yes
